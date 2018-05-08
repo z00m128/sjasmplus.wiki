@@ -25,5 +25,9 @@ Main Features
 - ZX Spectrum device emulation mode (pseudo op DEVICE)
 - ZX Spectrum specific directives and pseudo ops (SAVESNA, SAVETAP, SAVEHOB, INCHOB, INCTRD...)
 
+See [Installation page](https://github.com/z00m128/sjasmplus/wiki/Installation) for installation details.
+
+See [Documentation](http://z00m128.github.io/sjasmplus/documentation.html) for full details.
+
 This repository was created by import from original Aprisobal's repository @ https://sourceforge.net/projects/sjasmplus/.
 
